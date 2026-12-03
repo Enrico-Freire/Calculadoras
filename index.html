@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadoras</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="text/javascript" src="js/jquery.js "></script>
+
+    <script type="text/javascript">
+        function carregar(pagina) {
+            $("#conteudo").load(pagina);
+        }
+    </script>
+</head>
+
+<body>
+    <div id="menu">
+        <a href="javascript:carregar('pages/calc1.html')">Calculadora 1</a>
+        <a href="javascript:carregar('pages/calc2.html')">Calculadora 2</a>
+        <a href="javascript:carregar('pages/calc3.html')">Calculadora 3</a>
+    </div>
+    <div id="conteudo">
+        <!-- aqui estamos já chamando a função carregar para iniciar com a calculadora 1 carregada -->
+        <script>
+            carregar("pages/calc1.html");
+            carregar("pages/calc2.html");
+            carregar("pages/calc3.html");
+        </script>
+    </div>
+
+</body>
+
+</html>
